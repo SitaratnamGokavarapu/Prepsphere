@@ -1,0 +1,246 @@
+:root {
+	--primary: #4f46e5;
+	--secondary: #7c3aed;
+	--success: #10b981;
+	--danger: #ef4444;
+	--warning: #f59e0b;
+	--light: #f8fafc;
+	--dark: #1e293b;
+}
+
+body {
+	background: linear-gradient(135deg, #eef2ff, #f8fafc, #ede9fe);
+	min-height: 100vh;
+	font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar-custom {
+	background: linear-gradient(90deg, #4f46e5, #7c3aed);
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+	font-size: 24px;
+	font-weight: bold;
+}
+
+/* Cards */
+.dashboard-card {
+	border: none;
+	border-radius: 20px;
+	color: white;
+	transition: 0.3s;
+}
+
+.dashboard-card:hover {
+	transform: translateY(-5px);
+}
+
+.card-app {
+	background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+.card-selected {
+	background: linear-gradient(135deg, #10b981, #34d399);
+}
+
+.card-rejected {
+	background: linear-gradient(135deg, #ef4444, #f87171);
+}
+
+.card-question {
+	background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+/* Forms */
+.form-card {
+	background: white;
+	border-radius: 20px;
+	padding: 30px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-control, .form-select {
+	border-radius: 12px;
+}
+
+/* Buttons */
+.btn-custom {
+	background: linear-gradient(90deg, #4f46e5, #7c3aed);
+	color: white;
+	border: none;
+	border-radius: 12px;
+	padding: 10px 20px;
+}
+
+.btn-custom:hover {
+	opacity: 0.9;
+}
+
+/* Tables */
+.table-card {
+	background: white;
+	border-radius: 20px;
+	padding: 20px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.table thead {
+	background: #4f46e5;
+	color: white;
+}
+
+/* Dashboard Menu */
+.menu-btn {
+	width: 100%;
+	padding: 20px;
+	border-radius: 18px;
+	font-size: 18px;
+	font-weight: 600;
+	transition: all 0.3s ease;
+}
+
+.menu-btn:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-card {
+	border: none;
+	border-radius: 20px;
+	color: white;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+	transition: 0.3s;
+}
+
+.dashboard-card:hover {
+	transform: translateY(-6px);
+}
+
+.card-app {
+	background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+.card-selected {
+	background: linear-gradient(135deg, #10b981, #34d399);
+}
+
+.card-rejected {
+	background: linear-gradient(135deg, #ef4444, #f87171);
+}
+
+.card-question {
+	background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+.dashboard-card h2 {
+	font-size: 2rem;
+	font-weight: bold;
+	margin-top: 10px;
+}
+
+.dashboard-card h6 {
+	opacity: 0.9;
+}
+/* Page Title */
+.page-title {
+	font-size: 32px;
+	font-weight: 700;
+	color: #4f46e5;
+	margin-bottom: 25px;
+}
+
+/* Form Container */
+.form-card {
+	background: white;
+	border-radius: 20px;
+	padding: 30px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Labels */
+.form-label {
+	font-weight: 600;
+	color: #334155;
+}
+
+/* Inputs */
+.form-control, .form-select {
+	border-radius: 12px;
+	padding: 10px;
+}
+
+/* Tables */
+.table-card {
+	background: white;
+	padding: 25px;
+	border-radius: 20px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.table thead {
+	background: #4f46e5;
+	color: white;
+}
+
+/* Buttons */
+.btn-custom {
+	background: linear-gradient(90deg, #4f46e5, #7c3aed);
+	color: white;
+	border: none;
+	border-radius: 12px;
+	padding: 10px 20px;
+}
+
+.btn-custom:hover {
+	color: white;
+	opacity: 0.9;
+}
+
+.hero-card {
+	background: white;
+	padding: 40px;
+	border-radius: 25px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-card p {
+	font-size: 18px;
+	margin-bottom: 15px;
+}
+
+.display-4 {
+	color: #4f46e5;
+}
+
+.table td, .table th {
+	vertical-align: middle;
+}
+
+.btn-sm {
+	border-radius: 10px;
+}
+
+.badge {
+	font-size: 0.85rem;
+	padding: 8px 12px;
+	border-radius: 10px;
+}
+
+.navbar-custom .nav-link {
+	color: white !important;
+	font-weight: 500;
+	margin-left: 10px;
+	transition: 0.3s;
+}
+
+.navbar-custom .nav-link:hover {
+	transform: translateY(-2px);
+	opacity: 0.9;
+}
+
+.navbar-brand {
+	font-size: 1.5rem;
+	font-weight: 700;
+}
